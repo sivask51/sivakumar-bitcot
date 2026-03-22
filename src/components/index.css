@@ -1,0 +1,17 @@
+.supporting-main {
+    width: 35%;
+    height: 46rem;
+    padding: 1rem;
+    color: rgb(231, 235, 238);
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(6, 6, 10);
+    
+}
+
+.supporting {
+    color: white;
+     height: 10rem;
+   
+}
+

@@ -1,0 +1,22 @@
+.contact-card{
+display: flex;
+gap: 50px;
+padding: 20px;
+/* background-color: white; */
+}
+.contact-info{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    /* padding: 10px; */
+}
+.contact-actions{
+   
+    display: flex;
+     align-items: center;
+    gap: 13px;
+}
+.contact-id{
+    display: flex;
+    align-items: center;
+}
